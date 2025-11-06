@@ -25,7 +25,9 @@ py -m jupyter lab
 
 ## Description
 Il s'agit de fichier avec l'extension .ipynb correspondant chacun a un Notebook Jupyterlab.
-Les traitements de données s'y font avec le langage Python 3
+Les traitements de données s'y font avec le langage Python 3.
+
+**Il y a les commentaires explicatifs inclus dans chaque fichier jupyterlab fourni.**
 
 
 
